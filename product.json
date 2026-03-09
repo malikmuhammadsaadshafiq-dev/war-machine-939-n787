@@ -1,0 +1,21 @@
+{
+  "id": "idea-1773014085939-n787",
+  "title": "Poozle",
+  "score": 68,
+  "description": "Open-source API aggregation layer for ticketing systems (Zendesk, Intercom, Jira)",
+  "targetUser": "Developers building tools that integrate with multiple ticketing platforms",
+  "monetization": "Cloud-hosted managed service with usage-based billing + enterprise support contracts",
+  "status": "building",
+  "createdAt": "2026-03-08T23:54:45.939Z",
+  "startedAt": "2026-03-09T00:32:09.932Z",
+  "completedAt": null,
+  "repoUrl": null,
+  "artifacts": [
+    "design",
+    "frontend",
+    "backend",
+    "qa",
+    "readme",
+    "release"
+  ]
+}
